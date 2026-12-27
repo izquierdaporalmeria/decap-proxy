@@ -1,4 +1,4 @@
-{
+{"packageManager": "yarn@1.22.22",
 	"name": "decap-proxy",
 	"version": "0.0.0",
 	"private": true,
